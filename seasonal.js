@@ -343,3 +343,5 @@
     }
   });
 })();
+
+document.addEventListener('DOMContentLoaded', function () { try { document.querySelectorAll('a[href^="https://ric-lee.co.uk"]').forEach(function (a) { if (a.href.indexOf('utm_') < 0) a.href = 'https://ric-lee.co.uk/?utm_source=rev-restore&utm_medium=footer&utm_campaign=site-credit'; }); } catch (e) {} });
